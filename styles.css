@@ -54,8 +54,8 @@ a { color: inherit; }
   overflow: hidden;
   isolation: isolate;
   background:
-    radial-gradient(ellipse at 50% 35%, rgb(176 125 43 / 28%), transparent 48%),
-    radial-gradient(ellipse at 50% 100%, #755017 0, #3d2a0f 45%, #1b140a 85%);
+    radial-gradient(ellipse at 50% 37%, rgb(255 218 143 / 32%), transparent 47%),
+    radial-gradient(ellipse at 50% 100%, #9b6b22 0, #65420f 42%, #281907 88%);
 }
 
 .invitation-cover::before,
@@ -63,26 +63,26 @@ a { color: inherit; }
   position: absolute;
   z-index: 4;
   inset: 14px;
-  border: 1px solid rgb(211 167 93 / 78%);
+  border: 1px solid rgb(255 222 157 / 82%);
   content: "";
   pointer-events: none;
 }
 
 .invitation-cover::after {
   inset: 20px;
-  border-color: rgb(240 212 142 / 42%);
+  border-color: rgb(255 234 189 / 55%);
 }
 
 .cover-glow {
   position: absolute;
   z-index: -1;
-  width: 360px;
-  height: 360px;
-  top: 38%;
+  width: 440px;
+  height: 440px;
+  top: 43%;
   left: 50%;
   border-radius: 50%;
-  background: rgb(232 173 67 / 20%);
-  filter: blur(85px);
+  background: rgb(255 192 76 / 27%);
+  filter: blur(92px);
   transform: translate(-50%, -50%);
   animation: glow-pulse 4s ease-in-out infinite alternate;
 }
@@ -91,18 +91,18 @@ a { color: inherit; }
   position: absolute;
   inset: 34px 26px 91px;
   overflow: hidden;
-  border: 2px solid #e4bb68;
+  border: 2px solid #f5d58e;
   border-bottom-width: 8px;
   border-radius: 50% 50% 0 0 / 23% 23% 0 0;
   background:
-    repeating-linear-gradient(90deg, transparent 0 9px, rgb(240 212 142 / 28%) 9px 10px, transparent 10px 18px),
-    repeating-linear-gradient(0deg, #163d62 0 9px, #d3a75d 9px 11px, #0c2845 11px 20px);
+    repeating-linear-gradient(90deg, transparent 0 9px, rgb(255 222 157 / 24%) 9px 10px, transparent 10px 18px),
+    repeating-linear-gradient(0deg, #754a12 0 9px, #d9a64a 9px 11px, #50320c 11px 20px);
   box-shadow:
-    inset 0 0 0 7px #0e2031,
+    inset 0 0 0 7px #3a260b,
     inset 0 0 0 10px #d3a75d,
-    inset 0 0 0 14px #14334f,
-    0 0 34px rgb(63 145 229 / 38%),
-    0 0 10px rgb(240 212 142 / 50%);
+    inset 0 0 0 14px #57380d,
+    0 0 34px rgb(255 190 74 / 28%),
+    0 0 14px rgb(255 222 157 / 62%);
 }
 
 .arch-frame::before,
@@ -115,14 +115,14 @@ a { color: inherit; }
 
 .arch-frame::before {
   inset: 9px;
-  border: 1px solid rgb(251 220 145 / 88%);
+  border: 1px solid rgb(255 237 191 / 92%);
   border-bottom: 0;
   border-radius: inherit;
 }
 
 .arch-frame::after {
   inset: 19px;
-  border: 1px solid rgb(240 212 142 / 56%);
+  border: 1px solid rgb(255 222 157 / 64%);
   border-bottom: 0;
   border-radius: inherit;
 }
@@ -135,9 +135,9 @@ a { color: inherit; }
   border-bottom: 0;
   border-radius: 50% 50% 0 0 / 24% 24% 0 0;
   background:
-    radial-gradient(ellipse at 50% 40%, rgb(191 139 45 / 20%), transparent 58%),
-    linear-gradient(90deg, #1b140a, #48310f 22%, #34230e 78%, #1b140a);
-  box-shadow: inset 0 0 35px rgb(0 0 0 / 55%), 0 0 18px rgb(68 151 230 / 38%);
+    radial-gradient(ellipse at 50% 40%, rgb(255 215 132 / 17%), transparent 58%),
+    linear-gradient(90deg, #2c1c08, #684715 22%, #50350f 78%, #2c1c08);
+  box-shadow: inset 0 0 35px rgb(0 0 0 / 40%), 0 0 20px rgb(255 190 74 / 32%);
 }
 
 .arch-crown {
@@ -152,20 +152,20 @@ a { color: inherit; }
   border-top: 3px solid var(--accent-light);
   border-bottom: 4px double var(--accent-light);
   background:
-    radial-gradient(ellipse at 50% 0, #f1ce7b 0 3px, transparent 4px) 0 0 / 18px 17px,
-    linear-gradient(180deg, #194a79, #102f50);
+    radial-gradient(ellipse at 50% 0, #fff0bd 0 3px, transparent 4px) 0 0 / 18px 17px,
+    linear-gradient(180deg, #b47a24, #704511);
   box-shadow: 0 4px 11px rgb(0 0 0 / 42%);
 }
 
 .crown-flower {
-  color: #ffe3a2;
+  color: #fff0c4;
   font-size: 15px;
-  text-shadow: 0 0 7px #ffc660;
+  text-shadow: 0 0 9px #ffd978;
 }
 
 .crown-flower:nth-child(even) {
   margin-top: 21px;
-  color: #f0bd63;
+  color: #f0c36d;
   font-size: 11px;
 }
 
@@ -175,11 +175,11 @@ a { color: inherit; }
   top: 91px;
   bottom: 0;
   width: 35px;
-  border: 2px solid #e0b966;
+  border: 2px solid #f1ce80;
   background:
     radial-gradient(circle, #fff0c4 0 2px, transparent 3px) center 7px / 17px 18px,
-    repeating-linear-gradient(180deg, #173e65 0 12px, #d3a75d 12px 15px, #0c2845 15px 26px);
-  box-shadow: inset 0 0 0 4px #0e2031, inset 0 0 0 6px #d3a75d, 0 0 15px rgb(211 167 93 / 42%);
+    repeating-linear-gradient(180deg, #754b14 0 12px, #d3a75d 12px 15px, #50330d 15px 26px);
+  box-shadow: inset 0 0 0 4px #3a260b, inset 0 0 0 6px #d3a75d, 0 0 16px rgb(255 198 88 / 35%);
 }
 
 .arch-column-left { left: 25px; }
@@ -192,8 +192,8 @@ a { color: inherit; }
   bottom: 0;
   left: 9px;
   height: 15px;
-  border-top: 3px solid #f1d48f;
-  background: linear-gradient(180deg, #347ebc, #102c48);
+  border-top: 3px solid #fff0bd;
+  background: linear-gradient(180deg, #d5a448, #754a12);
   box-shadow: 0 -3px 12px rgb(211 167 93 / 42%);
 }
 
@@ -228,7 +228,7 @@ a { color: inherit; }
 
 .welcome-line {
   margin: 0 0 10px;
-  color: #dcecff;
+  color: #f4dca8;
   font-family: var(--serif);
   font-size: 11px;
   font-style: italic;
@@ -238,13 +238,13 @@ a { color: inherit; }
 
 .cover-copy h1 {
   margin: 0;
-  color: #f1f8ff;
+  color: #fff5dd;
   font-family: var(--serif);
   font-size: clamp(42px, 11vw, 58px);
   font-weight: 400;
   letter-spacing: -0.045em;
   line-height: 1.05;
-  text-shadow: 0 2px 17px rgb(116 188 255 / 36%);
+  text-shadow: 0 2px 20px rgb(255 195 84 / 35%);
 }
 
 .cover-copy h1 span,
@@ -274,7 +274,7 @@ a { color: inherit; }
 
 .cover-invitation {
   margin: 0;
-  color: #e1edfa;
+  color: #f8e9c7;
   font-family: var(--serif);
   font-size: 11px;
   font-weight: 400;
@@ -308,8 +308,8 @@ a { color: inherit; }
   z-index: 5;
   bottom: 97px;
   left: 50%;
-  width: 85px;
-  height: 93px;
+  width: 110px;
+  height: 120px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -335,11 +335,21 @@ a { color: inherit; }
 
 .diya-art::before {
   position: absolute;
-  inset: 5px -25px 3px;
+  inset: -12px -30px -8px;
   border-radius: 50%;
-  background: radial-gradient(ellipse, rgb(255 180 62 / 0%), transparent 68%);
+  background: radial-gradient(ellipse, rgb(255 198 83 / 19%), transparent 68%);
   content: "";
   transition: background 450ms ease;
+}
+
+.diya-art::after {
+  position: absolute;
+  z-index: -1;
+  inset: -5px -20px 2px;
+  border: 1px solid rgb(255 224 157 / 42%);
+  border-radius: 50%;
+  box-shadow: 0 0 22px rgb(255 191 74 / 19%), inset 0 0 18px rgb(255 191 74 / 12%);
+  content: "";
 }
 
 .invitation-cover.is-lighting .diya-art::before {
@@ -348,16 +358,17 @@ a { color: inherit; }
 
 .flame {
   position: absolute;
-  bottom: 46px;
-  left: 31px;
-  width: 22px;
-  height: 38px;
+  bottom: 53px;
+  left: 41px;
+  width: 29px;
+  height: 48px;
   border-radius: 75% 15% 65% 45%;
   background: radial-gradient(ellipse at 52% 72%, #fffef0 0 15%, #fff0bf 28%, #ffd970 47%, #ffb13b 65%, rgb(255 157 39 / 0%) 82%);
-  filter: none;
-  opacity: 0;
-  transform: rotate(3deg) scale(0.1);
+  filter: drop-shadow(0 0 8px #fff2ae) drop-shadow(0 0 18px rgb(255 195 53 / 76%));
+  opacity: 0.9;
+  transform: rotate(3deg) scale(0.88);
   transform-origin: 50% 100%;
+  animation: flame-flicker 2.4s ease-in-out infinite alternate;
 }
 
 .invitation-cover.is-lighting .flame {
@@ -366,8 +377,8 @@ a { color: inherit; }
 
 .diya-wick {
   position: absolute;
-  bottom: 43px;
-  left: 42px;
+  bottom: 51px;
+  left: 53px;
   width: 3px;
   height: 9px;
   background: #472b18;
@@ -375,10 +386,10 @@ a { color: inherit; }
 
 .diya-bowl {
   position: absolute;
-  bottom: 22px;
-  left: 10px;
-  width: 65px;
-  height: 25px;
+  bottom: 23px;
+  left: 14px;
+  width: 82px;
+  height: 31px;
   border: 2px solid #fff0bf;
   border-radius: 6px 6px 48% 48%;
   background: linear-gradient(180deg, #ffe28a, #bd8134 79%);
@@ -387,9 +398,9 @@ a { color: inherit; }
 
 .diya-foot {
   position: absolute;
-  bottom: 13px;
-  left: 34px;
-  width: 18px;
+  bottom: 11px;
+  left: 43px;
+  width: 24px;
   height: 10px;
   border-bottom: 3px solid #d4a450;
   border-radius: 50%;
@@ -400,7 +411,7 @@ a { color: inherit; }
   z-index: 5;
   bottom: 44px;
   margin: 0;
-  color: #edd49c;
+  color: #f8dfa7;
   font-size: 8px;
   letter-spacing: 0.28em;
 }
