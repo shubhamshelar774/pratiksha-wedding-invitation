@@ -1,5 +1,5 @@
 :root {
-  color-scheme: dark;
+  color-scheme: only dark;
   --night: #170e13;
   --velvet: #24131a;
   --wine: #3a1720;
@@ -63,14 +63,14 @@ a { color: inherit; }
   position: absolute;
   z-index: 4;
   inset: 14px;
-  border: 1px solid rgb(211 167 93 / 58%);
+  border: 1px solid rgb(255 215 110 / 78%);
   content: "";
   pointer-events: none;
 }
 
 .invitation-cover::after {
   inset: 20px;
-  border-color: rgb(240 212 142 / 22%);
+  border-color: rgb(255 224 142 / 38%);
 }
 
 .cover-glow {
@@ -91,7 +91,7 @@ a { color: inherit; }
   position: absolute;
   inset: 34px 26px 91px;
   overflow: hidden;
-  border: 2px solid #bd8a43;
+  border: 2px solid #ffd45f;
   border-bottom-width: 8px;
   border-radius: 50% 50% 0 0 / 23% 23% 0 0;
   background:
@@ -101,7 +101,8 @@ a { color: inherit; }
     inset 0 0 0 7px #391a19,
     inset 0 0 0 10px #e3b764,
     inset 0 0 0 14px #51221c,
-    0 0 34px rgb(234 151 62 / 26%);
+    0 0 34px rgb(255 191 64 / 38%),
+    0 0 10px rgb(255 224 130 / 45%);
 }
 
 .arch-frame::before,
@@ -130,13 +131,13 @@ a { color: inherit; }
   position: absolute;
   z-index: 0;
   inset: 95px 34px 0;
-  border: 3px solid #d5a856;
+  border: 3px solid #f4c85a;
   border-bottom: 0;
   border-radius: 50% 50% 0 0 / 24% 24% 0 0;
   background:
     radial-gradient(ellipse at 50% 40%, rgb(108 47 36 / 16%), transparent 58%),
     linear-gradient(90deg, #160e14, #241219 22%, #1a1016 78%, #160e14);
-  box-shadow: inset 0 0 35px rgb(0 0 0 / 55%), 0 0 18px rgb(245 187 89 / 30%);
+  box-shadow: inset 0 0 35px rgb(0 0 0 / 55%), 0 0 18px rgb(255 196 70 / 42%);
 }
 
 .arch-crown {
@@ -174,11 +175,11 @@ a { color: inherit; }
   top: 91px;
   bottom: 0;
   width: 35px;
-  border: 2px solid #dcb362;
+  border: 2px solid #ffdc72;
   background:
-    radial-gradient(circle, #f3d48f 0 2px, transparent 3px) center 7px / 17px 18px,
-    repeating-linear-gradient(180deg, #a15a30 0 12px, #e1b466 12px 14px, #69331f 14px 26px);
-  box-shadow: inset 0 0 0 4px #4e241d, inset 0 0 0 6px #edc574, 0 0 15px rgb(0 0 0 / 46%);
+    radial-gradient(circle, #fff0a6 0 2px, transparent 3px) center 7px / 17px 18px,
+    repeating-linear-gradient(180deg, #875125 0 12px, #ffd45f 12px 15px, #5a321d 15px 26px);
+  box-shadow: inset 0 0 0 4px #4e241d, inset 0 0 0 6px #f4c85a, 0 0 15px rgb(255 202 86 / 45%);
 }
 
 .arch-column-left { left: 25px; }
@@ -191,9 +192,9 @@ a { color: inherit; }
   bottom: 0;
   left: 9px;
   height: 15px;
-  border-top: 3px solid #f1d48f;
-  background: linear-gradient(180deg, #b8813a, #51251d);
-  box-shadow: 0 -3px 12px rgb(240 185 92 / 34%);
+  border-top: 3px solid #ffe28c;
+  background: linear-gradient(180deg, #c89538, #51251d);
+  box-shadow: 0 -3px 12px rgb(255 201 78 / 48%);
 }
 
 .cover-copy {
@@ -342,17 +343,17 @@ a { color: inherit; }
 }
 
 .invitation-cover.is-lighting .diya-art::before {
-  background: radial-gradient(ellipse, rgb(255 183 66 / 46%), rgb(255 131 35 / 16%) 35%, transparent 72%);
+  background: radial-gradient(ellipse, rgb(255 218 100 / 62%), rgb(255 173 51 / 25%) 35%, transparent 72%);
 }
 
 .flame {
   position: absolute;
   bottom: 46px;
-  left: 37px;
-  width: 14px;
-  height: 27px;
+  left: 34px;
+  width: 17px;
+  height: 31px;
   border-radius: 75% 15% 65% 45%;
-  background: radial-gradient(ellipse at 58% 69%, #fff8cc 0 16%, #ffd45e 30%, #ff8a28 58%, rgb(255 102 20 / 0%) 76%);
+  background: radial-gradient(ellipse at 52% 72%, #fffef0 0 15%, #fff0a6 28%, #ffd63e 47%, #ffad1f 65%, rgb(255 139 18 / 0%) 82%);
   filter: none;
   opacity: 0;
   transform: rotate(3deg) scale(0.1);
@@ -378,10 +379,10 @@ a { color: inherit; }
   left: 10px;
   width: 65px;
   height: 25px;
-  border: 2px solid #f4d184;
+  border: 2px solid #fff0a6;
   border-radius: 6px 6px 48% 48%;
-  background: linear-gradient(180deg, #e2ae53, #71341f 79%);
-  box-shadow: 0 0 19px rgb(245 157 55 / 45%), inset 0 2px 5px rgb(255 228 162 / 62%);
+  background: linear-gradient(180deg, #ffe28a, #c88a27 79%);
+  box-shadow: 0 0 22px rgb(255 193 56 / 62%), inset 0 2px 5px rgb(255 246 196 / 75%);
 }
 
 .diya-foot {
@@ -954,7 +955,7 @@ body.invitation-open .names-reveal-copy .discover-link { animation-delay: 800ms;
     transform: rotate(-12deg) scale(0.12, 0.25);
   }
   to {
-    filter: drop-shadow(0 0 9px #ffae41) drop-shadow(0 0 20px rgb(255 135 38 / 75%));
+    filter: drop-shadow(0 0 10px #fff2ae) drop-shadow(0 0 24px rgb(255 195 53 / 92%));
     opacity: 1;
     transform: rotate(3deg) scale(1);
   }
