@@ -830,7 +830,7 @@ body.invitation-open .names-reveal-copy .discover-link { animation-delay: 800ms;
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center 55%;
   transition: transform 500ms ease;
 }
 
