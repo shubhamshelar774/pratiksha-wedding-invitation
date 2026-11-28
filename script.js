@@ -18,6 +18,58 @@ function updateCountdown() {
 updateCountdown();
 window.setInterval(updateCountdown, 1000);
 
+const openingScreen = document.querySelector("#opening-screen");
+const openInvitationButton = document.querySelector("#open-invitation");
+const invitationContent = document.querySelector("#invitation-content");
+
+openInvitationButton.addEventListener("click", () => {
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  openInvitationButton.disabled = true;
+  openingScreen.classList.add("is-lighting");
+  openingScreen.setAttribute("aria-busy", "true");
+  document.querySelector("#lighting-hint").textContent = "Lighting a little joy for you...";
+
+  window.setTimeout(() => {
+    openingScreen.hidden = true;
+    invitationContent.hidden = false;
+    document.body.classList.add("invitation-open");
+    const namesHeading = document.querySelector("#revealed-names");
+    namesHeading.focus({ preventScroll: true });
+    document.querySelector("#names-reveal").scrollIntoView({
+      behavior: "instant",
+      block: "start",
+    });
+  }, prefersReducedMotion ? 0 : 2600);
+});
+
+const photoSlides = [...document.querySelectorAll(".photo-slide")];
+const photoCounter = document.querySelector("#photo-counter");
+const previousPhotoButton = document.querySelector("#previous-photo");
+const nextPhotoButton = document.querySelector("#next-photo");
+let currentPhotoIndex = 0;
+
+function showPhoto(index) {
+  currentPhotoIndex = index;
+  photoSlides.forEach((slide, slideIndex) => {
+    slide.hidden = slideIndex !== currentPhotoIndex;
+  });
+  photoCounter.textContent = `Photo ${currentPhotoIndex + 1} of ${photoSlides.length}`;
+  previousPhotoButton.disabled = currentPhotoIndex === 0;
+  nextPhotoButton.disabled = currentPhotoIndex === photoSlides.length - 1;
+}
+
+previousPhotoButton.addEventListener("click", () => {
+  if (currentPhotoIndex > 0) {
+    showPhoto(currentPhotoIndex - 1);
+  }
+});
+
+nextPhotoButton.addEventListener("click", () => {
+  if (currentPhotoIndex < photoSlides.length - 1) {
+    showPhoto(currentPhotoIndex + 1);
+  }
+});
+
 document.querySelector("#calendar-button").addEventListener("click", () => {
   const calendar = [
     "BEGIN:VCALENDAR",

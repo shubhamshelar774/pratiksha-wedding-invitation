@@ -1,6 +1,6 @@
 # Shubham & Pratiksha — Wedding Invitation
 
-A mobile-first wedding invitation with an original illuminated-arch and diya design inspired by the supplied reference video. Built with plain HTML, CSS, and JavaScript.
+A mobile-first wedding invitation inspired by the supplied reference video. Guests tap the diya, watch it light, and then see the couple's photo and names revealed. The six couple photos are shown one at a time with previous and next controls.
 
 ## Invitation details
 
