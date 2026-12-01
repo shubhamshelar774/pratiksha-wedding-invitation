@@ -22,8 +22,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=12">
-    <script src="script.js?v=3" defer></script>
+    <link rel="stylesheet" href="styles.css?v=13">
+    <script src="script.js?v=4" defer></script>
   </head>
   <body>
     <main>
@@ -41,6 +41,22 @@
           <span class="seal-word" aria-hidden="true">Open</span>
         </button>
         <p class="cover-date" id="opening-hint">Tap the golden seal to open</p>
+      </section>
+
+      <section class="invitation-note" id="invitation-note" aria-labelledby="note-title" hidden>
+        <article class="letter-card">
+          <div class="letter-frame" aria-hidden="true"></div>
+          <p class="note-eyebrow">A note from our hearts</p>
+          <span class="note-ornament" aria-hidden="true">✦</span>
+          <p class="note-greeting">Dear family and friends,</p>
+          <h1 id="note-title" tabindex="-1">With joy in our hearts</h1>
+          <p class="note-message">We would be delighted to have you with us as we celebrate our wedding and begin our life together.</p>
+          <span class="note-divider" aria-hidden="true"><i></i>✦<i></i></span>
+          <p class="note-signoff">With love,</p>
+          <p class="note-names">Shubham <em>&amp;</em> Pratiksha</p>
+          <p class="note-date">19 &amp; 20 December 2026 <span>·</span> Pune</p>
+          <button class="note-continue" id="continue-invitation" type="button">Continue to our celebration <span aria-hidden="true">↓</span></button>
+        </article>
       </section>
 
       <div class="invitation-content" id="invitation-content" hidden>

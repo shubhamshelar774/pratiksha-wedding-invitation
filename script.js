@@ -20,6 +20,8 @@ window.setInterval(updateCountdown, 1000);
 
 const openingScreen = document.querySelector("#opening-screen");
 const openInvitationButton = document.querySelector("#open-invitation");
+const invitationNote = document.querySelector("#invitation-note");
+const continueInvitationButton = document.querySelector("#continue-invitation");
 const invitationContent = document.querySelector("#invitation-content");
 
 openInvitationButton.addEventListener("click", () => {
@@ -31,15 +33,26 @@ openInvitationButton.addEventListener("click", () => {
 
   window.setTimeout(() => {
     openingScreen.hidden = true;
-    invitationContent.hidden = false;
-    document.body.classList.add("invitation-open");
-    const namesHeading = document.querySelector("#revealed-names");
-    namesHeading.focus({ preventScroll: true });
-    document.querySelector("#names-reveal").scrollIntoView({
+    invitationNote.hidden = false;
+    const noteHeading = document.querySelector("#note-title");
+    noteHeading.focus({ preventScroll: true });
+    invitationNote.scrollIntoView({
       behavior: "instant",
       block: "start",
     });
   }, prefersReducedMotion ? 0 : 2600);
+});
+
+continueInvitationButton.addEventListener("click", () => {
+  invitationNote.hidden = true;
+  invitationContent.hidden = false;
+  document.body.classList.add("invitation-open");
+  const namesHeading = document.querySelector("#revealed-names");
+  namesHeading.focus({ preventScroll: true });
+  document.querySelector("#names-reveal").scrollIntoView({
+    behavior: "instant",
+    block: "start",
+  });
 });
 
 const photoSlides = [...document.querySelectorAll(".photo-slide")];
