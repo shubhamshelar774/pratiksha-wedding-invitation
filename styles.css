@@ -175,9 +175,59 @@ a { color: inherit; }
   text-shadow: 0 2px 16px rgb(255 255 255 / 78%);
 }
 
+.cover-copy h1 span,
 .invitation-footer h2 em {
   color: var(--accent);
   font-style: italic;
+}
+
+.cover-centerpiece {
+  position: absolute;
+  z-index: 2;
+  top: 39%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.cover-center-flower {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(167 122 49 / 45%);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 5px rgb(167 122 49 / 8%),
+    0 0 0 7px rgb(167 122 49 / 8%);
+  color: var(--accent);
+  font-size: 34px;
+  text-shadow: 0 2px 9px rgb(167 122 49 / 25%);
+}
+
+.cover-center-caption {
+  margin: 20px 0 0;
+  color: var(--wine);
+  font-family: var(--serif);
+  font-size: 13px;
+  font-style: italic;
+  letter-spacing: 0.035em;
+  white-space: nowrap;
+}
+
+.cover-center-date {
+  margin: 10px 0 0;
+  color: var(--accent);
+  font-size: 8px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.cover-center-date span {
+  padding-inline: 4px;
 }
 
 .gold-divider {
@@ -450,18 +500,6 @@ a { color: inherit; }
 
 .note-divider i:last-child {
   transform: rotate(180deg);
-}
-
-.note-names {
-  margin: 8px 0 0;
-  color: var(--cream);
-  font-family: var(--serif);
-  font-size: 25px;
-}
-
-.note-names em {
-  color: var(--accent);
-  font-weight: 400;
 }
 
 .note-date {
@@ -1090,6 +1128,7 @@ body.invitation-open .names-reveal-copy .discover-link { animation-delay: 800ms;
   .cover-paper { inset-inline: 19px; }
   .cover-copy { top: 12%; }
   .cover-copy h1 { font-size: clamp(28px, 8vw, 32px); }
+  .cover-center-caption { font-size: 11px; }
   .envelope-seal { bottom: 116px; width: 92px; height: 92px; }
   .envelope-folds { bottom: 98px; }
   .names-reveal-copy { padding-inline: 24px; }
