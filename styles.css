@@ -79,14 +79,14 @@ a { color: inherit; }
 .cover-glow {
   position: absolute;
   z-index: 1;
-  top: 50%;
+  bottom: 88px;
   left: 50%;
   width: 250px;
   height: 250px;
   border-radius: 50%;
   background: rgb(226 177 84 / 23%);
   filter: blur(52px);
-  transform: translate(-50%, -50%);
+  transform: translateX(-50%);
   animation: glow-pulse 3.6s ease-in-out infinite alternate;
 }
 
@@ -233,7 +233,7 @@ a { color: inherit; }
 .envelope-seal {
   position: absolute;
   z-index: 3;
-  top: 50%;
+  bottom: 122px;
   left: 50%;
   width: 104px;
   height: 104px;
@@ -252,14 +252,14 @@ a { color: inherit; }
     inset 0 0 0 6px rgb(153 103 34 / 48%);
   color: #654516;
   cursor: pointer;
-  transform: translate(-50%, -50%);
+  transform: translateX(-50%);
   transition: box-shadow 220ms ease, filter 220ms ease, transform 220ms ease;
 }
 
 .envelope-seal:hover {
   filter: brightness(1.05);
   box-shadow: 0 10px 24px rgb(102 70 27 / 30%), inset 0 0 0 4px rgb(255 247 224 / 66%), inset 0 0 0 6px rgb(153 103 34 / 48%);
-  transform: translate(-50%, calc(-50% - 2px));
+  transform: translateX(-50%) translateY(-2px);
 }
 
 .envelope-seal:focus-visible {
@@ -290,21 +290,21 @@ a { color: inherit; }
 .envelope-folds {
   position: absolute;
   z-index: 1;
-  top: 50%;
+  bottom: 104px;
   left: 50%;
   width: min(78%, 390px);
-  height: 58%;
+  height: 128px;
   background:
     linear-gradient(145deg, transparent 49.5%, rgb(167 122 49 / 35%) 50%, transparent 50.5%),
     linear-gradient(215deg, transparent 49.5%, rgb(167 122 49 / 35%) 50%, transparent 50.5%);
   pointer-events: none;
-  transform: translate(-50%, -50%);
+  transform: translateX(-50%);
   transition: opacity 400ms ease, transform 400ms ease;
 }
 
 .invitation-cover.is-opening .envelope-folds {
   opacity: 0;
-  transform: translate(-50%, calc(-50% - 10px));
+  transform: translateX(-50%) translateY(-10px);
 }
 
 .invitation-cover.is-opening .envelope-seal {
@@ -1060,14 +1060,14 @@ body.invitation-open .names-reveal-copy .discover-link { animation-delay: 800ms;
 }
 
 @keyframes seal-lift {
-  0% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-  70% { opacity: 1; transform: translate(-50%, calc(-50% - 15px)) scale(1.12); }
-  100% { opacity: 0; transform: translate(-50%, calc(-50% - 28px)) scale(0.78); }
+  0% { opacity: 1; transform: translateX(-50%) scale(1); }
+  70% { opacity: 1; transform: translateX(-50%) translateY(-15px) scale(1.12); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(-28px) scale(0.78); }
 }
 
 @keyframes glow-pulse {
-  from { opacity: 0.55; transform: translate(-50%, -50%) scale(0.86); }
-  to { opacity: 1; transform: translate(-50%, -50%) scale(1.12); }
+  from { opacity: 0.55; transform: translateX(-50%) scale(0.86); }
+  to { opacity: 1; transform: translateX(-50%) scale(1.12); }
 }
 
 @keyframes copy-appear {
@@ -1090,7 +1090,8 @@ body.invitation-open .names-reveal-copy .discover-link { animation-delay: 800ms;
   .cover-paper { inset-inline: 19px; }
   .cover-copy { top: 12%; }
   .cover-copy h1 { font-size: clamp(28px, 8vw, 32px); }
-  .envelope-seal { width: 92px; height: 92px; }
+  .envelope-seal { bottom: 116px; width: 92px; height: 92px; }
+  .envelope-folds { bottom: 98px; }
   .names-reveal-copy { padding-inline: 24px; }
   .action-row { gap: 7px; }
   .outline-button { padding-inline: 10px; font-size: 7px; }
