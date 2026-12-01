@@ -25,9 +25,9 @@ const invitationContent = document.querySelector("#invitation-content");
 openInvitationButton.addEventListener("click", () => {
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   openInvitationButton.disabled = true;
-  openingScreen.classList.add("is-lighting");
+  openingScreen.classList.add("is-opening");
   openingScreen.setAttribute("aria-busy", "true");
-  document.querySelector("#lighting-hint").textContent = "Lighting a little joy for you...";
+  document.querySelector("#opening-hint").textContent = "Unsealing a little joy for you...";
 
   window.setTimeout(() => {
     openingScreen.hidden = true;
